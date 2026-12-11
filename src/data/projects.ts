@@ -317,6 +317,7 @@ export const projects: Project[] = [
     image: "/projects/podologia-aguirrezabal-portada.webp",
     imageKind: "screenshot",
     imageAlt: "Portada de Podología Aguirrezabal con una foto de Gabriel en la consulta y el botón para pedir cita",
+    featured: true,
     client: "Gabriel Aguirrezabal",
     year: 2026,
     fullDescription: [
