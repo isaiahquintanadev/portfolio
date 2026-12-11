@@ -303,6 +303,27 @@ export const projects: Project[] = [
     },
   },
   {
+    title: "Podología Aguirrezabal",
+    slug: "podologia-aguirrezabal",
+    category: "Web de negocio local",
+    summary: "Web de presentación para Gabriel Aguirrezabal, podólogo en Portugalete, con información sobre sus tratamientos y cómo pedir cita.",
+    seoTitle: "Desarrollo web para Podología Aguirrezabal",
+    seoDescription: "Desarrollo de la web de Gabriel Aguirrezabal, podólogo en Portugalete, para presentar la consulta, sus tratamientos y los canales de contacto.",
+    description:
+      "Web de presentación para la consulta de Gabriel Aguirrezabal en Portugalete. Reúne información sobre el profesional y sus tratamientos y facilita el contacto para pedir cita.",
+    tech: ["Next.js", "React", "TypeScript", "TailwindCSS"],
+    href: "https://www.aguirrezabalpodologia.com/",
+    status: "Client",
+    image: "/projects/podologia-aguirrezabal-portada.webp",
+    imageKind: "screenshot",
+    imageAlt: "Portada de Podología Aguirrezabal con una foto de Gabriel en la consulta y el botón para pedir cita",
+    client: "Gabriel Aguirrezabal",
+    year: 2026,
+    fullDescription: [
+      "El desarrollo se centró en que la web funcionara bien en móvil y permitiera encontrar rápidamente la ubicación de la consulta y el teléfono de contacto.",
+    ],
+  },
+  {
     title: "Fast Image Convert",
     slug: "fast-image-convert",
     category: "Herramienta web",

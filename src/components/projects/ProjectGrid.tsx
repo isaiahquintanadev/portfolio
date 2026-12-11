@@ -26,6 +26,7 @@ export default function ProjectGrid({
     <div className="grid gap-x-10 gap-y-14 md:grid-cols-2">
       {projects.map((project) => {
         const spotlight = highlightFirst && project.spotlight;
+        const detailLabel = project.caseStudy ? "Ver caso de estudio" : "Ver ficha";
         const image = project.previewImage ?? (project.image ? {
           src: project.image,
           alt: project.imageAlt ?? project.title,
@@ -86,8 +87,8 @@ export default function ProjectGrid({
               </ul>
 
               <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-6">
-                <Link href={projectPath(project)} aria-label={`Ver caso de estudio de ${project.title}`} className="button-primary">
-                  Ver caso de estudio
+                <Link href={projectPath(project)} aria-label={`${detailLabel} de ${project.title}`} className="button-primary">
+                  {detailLabel}
                 </Link>
                 {project.href && (
                   <a href={project.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-muted hover:text-white" aria-label={`Abrir web de ${project.title} en una nueva pestaña`}>
